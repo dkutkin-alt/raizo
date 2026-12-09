@@ -29,6 +29,8 @@
       <nav aria-label="Основная навигация">
         <a href="#project">Проект</a>
         <a href="#solutions">Решения</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#faq">Вопросы</a>
         <a href="#about">О нас</a>
         <a href="#contact">Контакты</a>
       </nav>
@@ -120,7 +122,64 @@
     </div>
   </section>
 
-  <section class="about-section" id="about">
+  <section class="pricing-section" id="pricing">
+        <div class="section-kicker">
+          <span>/ 04</span>
+          <p>7 ДНЕЙ БЕСПЛАТНО<br>НА ЛЮБОМ ТАРИФЕ</p>
+        </div>
+        <div class="section-heading">
+          <p>ТАРИФЫ</p>
+          <h2>Начните<br>бесплатно.</h2>
+        </div>
+        <div class="period-switch" role="group" aria-label="Период оплаты">
+          <button type="button" class="is-active" data-period="month" aria-pressed="true">Месяц</button>
+          <button type="button" data-period="year" aria-pressed="false">Год <i>−20%</i></button>
+        </div>
+        <div class="plans">
+          <article class="plan">
+            <h3>Старт</h3>
+            <p class="plan-price"><b data-month="990" data-year="792">990</b> ₽ <span>/ мес</span></p>
+            <p class="plan-note" data-year-note hidden>при оплате за год</p>
+            <ul><li>1 соцсеть на выбор</li><li>До 300 диалогов в месяц</li><li>CRM и утренняя сводка</li><li>Каталог вашей компании</li></ul>
+            <a class="plan-button" href="#contact">Попробовать 7 дней <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="plan is-featured">
+            <h3>Бизнес</h3><em class="plan-badge">Чаще выбирают</em>
+            <p class="plan-price"><b data-month="2&nbsp;490" data-year="1&nbsp;992">2&nbsp;490</b> ₽ <span>/ мес</span></p>
+            <p class="plan-note" data-year-note hidden>при оплате за год</p>
+            <ul><li>Все 5 соцсетей</li><li>До 1 500 диалогов в месяц</li><li>Посты и ответы в вашем стиле</li><li>Напоминания покупателям</li><li>Запись и бронирование</li></ul>
+            <a class="plan-button" href="#contact">Попробовать 7 дней <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="plan">
+            <h3>Команда</h3>
+            <p class="plan-price"><b data-month="5&nbsp;990" data-year="4&nbsp;792">5&nbsp;990</b> ₽ <span>/ мес</span></p>
+            <p class="plan-note" data-year-note hidden>при оплате за год</p>
+            <ul><li>Всё из тарифа «Бизнес»</li><li>До 5 000 диалогов в месяц</li><li>Кабинет команды и сигналы</li><li>Приоритетная поддержка</li></ul>
+            <a class="plan-button" href="#contact">Попробовать 7 дней <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq-section" id="faq">
+        <div class="section-kicker">
+          <span>/ 05</span>
+          <p>ОТВЕЧАЕМ<br>ЗАРАНЕЕ</p>
+        </div>
+        <div class="section-heading">
+          <p>ВОПРОСЫ</p>
+          <h2>Частые<br>вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <details><summary>Нужно ли уметь программировать?</summary><p>Нет. Соцсети подключаются в кабинете за пару кликов, а Рэй сразу знает каталог вашей компании.</p></details>
+          <details><summary>Подойдёт ли мой бизнес?</summary><p>Да, если вы продаёте в соцсетях или мессенджерах: магазин, салон, онлайн-школа, сетевой бизнес. Загрузите каталог и условия, и Рэй выучит их.</p></details>
+          <details><summary>Покупатели поймут, что им отвечает ИИ?</summary><p>Вы решаете сами: Рэй может представляться вашим ИИ-помощником или писать от вашего имени. Настройка меняется в кабинете в любой момент.</p></details>
+          <details><summary>Что, если Рэй не знает ответа?</summary><p>Он не придумывает. Скажет покупателю, что уточнит, и передаст вопрос вам с коротким пересказом диалога.</p></details>
+          <details><summary>Кто видит моих покупателей?</summary><p>Только вы и те, кому вы откроете доступ. Мы не передаём ваших клиентов третьим лицам.</p></details>
+          <details><summary>Можно отменить подписку?</summary><p>Да, в любой момент в кабинете. Первые 7 дней бесплатны на любом тарифе.</p></details>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
     <p>/ RAIZO — ЭТО</p>
     <blockquote>
       Не ещё один чат-бот.<br>А продавец и CRM<br>в одном кабинете.
@@ -129,7 +188,7 @@
 
   <section class="contact-section" id="contact">
     <div>
-      <p class="eyebrow">/ 04 &nbsp;&nbsp; НАЧНЁМ С ДИАЛОГА</p>
+      <p class="eyebrow">/ 06 &nbsp;&nbsp; НАЧНЁМ С ДИАЛОГА</p>
       <h2>Готовы продавать<br>без пауз?</h2>
     </div>
     <a href="mailto:hello@raizo.ai" class="contact-button">
@@ -144,5 +203,6 @@
   </section>
 </main>
 <script src="/assets/js/hero.js" defer></script>
+<script src="/assets/js/pricing.js" defer></script>
 </body>
 </html>
