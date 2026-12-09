@@ -1,208 +1,234 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-hv="spot">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RAIZO — ИИ-бот для продаж и CRM</title>
-<meta name="description" content="Рэй отвечает покупателям в Telegram, MAX, ВКонтакте, WhatsApp и Instagram, подбирает продукт и доводит до заказа. Каждый диалог и заказ попадают в CRM.">
-<meta name="theme-color" content="#252b28">
+<title>RAIZO — ИИ-агент для продаж в соцсетях и мессенджерах</title>
+<meta name="description" content="Рэй — ИИ-агент для продаж в Telegram, MAX, ВКонтакте, WhatsApp и Instagram. Отвечает покупателям, подбирает продукты, доводит до заказа и сам ведёт CRM. 7 дней бесплатно.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="RAIZO">
-<meta property="og:title" content="RAIZO — ИИ-бот для продаж и CRM">
-<meta property="og:description" content="Продаёт 24/7 за вас: отвечает покупателям в соцсетях, доводит до заказа и ведёт CRM.">
+<meta property="og:title" content="RAIZO — продаёт 24/7 за вас">
+<meta property="og:description" content="Рэй — ИИ-агент для продаж в Telegram, MAX, ВКонтакте, WhatsApp и Instagram. Отвечает покупателям, подбирает продукты, доводит до заказа и сам ведёт CRM. 7 дней бесплатно.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/geist-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
+<header class="top wrap" id="top"><div class="in">
+ <a href="#hero" aria-label="RAIZO — на главную"><svg class="logo" viewBox="-20 -1845 8574 1875" role="img" aria-label="RAIZO"><defs><linearGradient id="lgh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".9"/><stop offset=".85" stop-color="var(--acc)" stop-opacity="0"/></linearGradient></defs><circle cx="2856" cy="-1422" r="412" fill="var(--acc)" opacity=".2"/><circle cx="2856" cy="-1422" r="247" fill="var(--acc)"/><polygon points="2357,0 2856,-1033 3356,0" fill="url(#lgh)"/><g transform="scale(1,-1)"><path d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z M3069.96 1374H2637.96L1942.96 0H2356.96L2856.96 1034L3355.96 0H3769.96Z M4035.92 0V1374H4406.92V0Z M4797.88 0V287L5700.88 1073H4824.88V1374H6233.88V1122L5289.88 301H6253.88V0Z M8410.84 686Q8410.84 509 8345.84 373.5Q8280.84 238 8159.84 147.0Q8038.84 56 7866.34 9.5Q7693.84 -37 7478.84 -37Q7263.84 -37 7090.34 9.5Q6916.84 56 6794.84 147.0Q6672.84 238 6606.84 373.5Q6540.84 509 6540.84 686Q6540.84 863 6606.84 998.5Q6672.84 1134 6794.84 1225.0Q6916.84 1316 7090.34 1362.5Q7263.84 1409 7478.84 1409Q7693.84 1409 7866.34 1362.5Q8038.84 1316 8159.84 1225.0Q8280.84 1134 8345.84 998.5Q8410.84 863 8410.84 686ZM8035.84 686Q8035.84 763 8011.34 839.5Q7986.84 916 7924.34 977.0Q7861.84 1038 7753.84 1076.0Q7645.84 1114 7478.84 1114Q7366.84 1114 7281.84 1096.5Q7196.84 1079 7134.84 1048.0Q7072.84 1017 7030.84 975.5Q6988.84 934 6963.84 886.5Q6938.84 839 6928.34 787.5Q6917.84 736 6917.84 686Q6917.84 635 6928.34 583.0Q6938.84 531 6963.84 483.5Q6988.84 436 7030.84 395.0Q7072.84 354 7134.84 323.5Q7196.84 293 7281.84 275.5Q7366.84 258 7478.84 258Q7645.84 258 7753.84 296.0Q7861.84 334 7924.34 395.0Q7986.84 456 8011.34 532.5Q8035.84 609 8035.84 686Z" fill="currentColor"/></g></svg></a>
+ <div class="hact"><a class="btn ghost" href="#login">Войти</a><a class="btn" href="#try">Попробовать</a></div>
+</div></header>
+
 <main>
-  <section class="hero" id="project">
-    <header class="site-header">
-      <a class="logo" href="#project" aria-label="RAIZO — на главную">
-        RAIZO
-      </a>
-      <span class="header-rule" aria-hidden="true"></span>
-      <span class="header-tag">AI / SALES / CRM</span>
-      <nav aria-label="Основная навигация">
-        <a href="#project">Проект</a>
-        <a href="#solutions">Решения</a>
-        <a href="#pricing">Тарифы</a>
-        <a href="#faq">Вопросы</a>
-        <a href="#about">О нас</a>
-        <a href="#contact">Контакты</a>
-      </nav>
-      <a class="header-cta" href="#contact">
-        Обсудить проект <span aria-hidden="true">↗</span>
-      </a>
-    </header>
 
-    <div class="hero-index" aria-label="Раздел 1 из 4">
-      <span>/ 01</span>
-      <i aria-hidden="true"></i>
-      <p>ИИ-бот и CRM для продаж<br>в соцсетях и мессенджерах.</p>
-    </div>
+<div class="ask" id="ask" role="dialog" aria-labelledby="askT" hidden><h3 id="askT">Как вам удобнее?</h3><p>Выберите тему. Её можно сменить позже.</p><div class="opts"><button data-t="light"><i style="background:#F3EEE6;border:1px solid #DDD3C5"><b style="background:#241E19"></b></i>Лён — светлая</button><button data-t="dark"><i style="background:#14120F"><b style="background:#F2ECE3"></b></i>Ночь — тёмная</button></div></div>
+<div class="hero wrap" id="hero"><canvas id="field" aria-hidden="true"></canvas><canvas id="field2" aria-hidden="true"></canvas><div class="in">
+ <div class="corners"><p>ИИ-агент для продаж<br>в соцсетях и мессенджерах.</p></div>
+<h1 class="title"><span>Продаёт<sup class="k">24/7</sup></span><span class="l2">за вас</span></h1>
+ <div class="hb">
+  <div class="hb-l"><p class="lede">Рэй подключается к вашему боту в соцсетях, отвечает покупателям, подбирает продукты и доводит до заказа. <span>Вы просыпаетесь, а заказы уже в CRM.</span></p>
+  <div class="chan"><span>Telegram</span><span>MAX</span><span>ВКонтакте</span><span>WhatsApp</span><span>Instagram</span></div></div>
+  <a class="go" href="#try">Попробовать Рэя<i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5l10 10M15 6v9H6"/></svg></i></a>
+ </div>
+</div></div>
 
-    <div class="hero-copy">
-      <h1>
-        Продаёт
-        <br>24/7
-        <br>за вас
-      </h1>
-      <p class="hero-description">
-        Рэй отвечает покупателям в соцсетях и мессенджерах,
-        <br>подбирает продукт и доводит до заказа.
-        <br>Каждый диалог и заказ сразу попадают в CRM.
-      </p>
-      <div class="hero-actions">
-        <a class="primary-button" href="#contact">
-          Попробовать Рэя <span aria-hidden="true">↗</span>
-        </a>
-        <a class="play-link" href="#how-it-works">
-          <span class="play-icon" aria-hidden="true">▶</span>
-          Как это работает
-        </a>
-      </div>
-    </div>
+<section class="s wrap" id="demo"><div class="in">
+ <div class="split">
+  <div>
+   <h2>Один диалог, и заказ <span class="kw">готов</span></h2>
+   <p class="sub">Покупатель написал в 02:47. Рэй разобрался в задаче, снял сомнение и оформил заказ.</p>
+   <p class="sub mu">Анна узнала об этом утром из сводки. Сложные вопросы Рэй не додумывает, а передаёт ей.</p>
+   <div class="modes" role="group" aria-label="Режим"><button data-m="auto">Смотреть пример</button><button data-m="ask">Спросить самому</button></div>
+   <div class="tabs" role="group" aria-label="Соцсеть">
+    <button data-c="Telegram">Telegram</button><button data-c="MAX">MAX</button><button data-c="ВКонтакте">ВКонтакте</button><button data-c="WhatsApp">WhatsApp</button><button data-c="Instagram">Instagram</button>
+   </div>
+   <button class="replay" id="replay"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2.5 8a5.5 5.5 0 1 0 1.6-3.9M2.5 2.5v3h3"/></svg>Показать диалог заново</button>
+   <p class="hint" id="askHint" hidden>Вы — покупатель. Выбирайте вопросы под чатом, Рэй ответит.</p>
+  </div>
+  <div class="demo">
+   <div class="phone" data-ch="tg">
+    <div class="ph"><div class="av" id="chatAv"><svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="avI" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB02E" stop-opacity=".95"></stop><stop offset="1" stop-color="#FFB02E" stop-opacity="0"></stop></linearGradient></defs><rect width="120" height="120" rx="28" fill="#14120F"></rect><circle cx="60" cy="31.4" r="22" fill="#FFB02E" opacity=".22"></circle><circle cx="60" cy="31.4" r="12.5" fill="#FFB02E"></circle><polygon points="40.9,90.0 60.0,50.4 79.1,90.0" fill="url(#avI)"></polygon><polygon points="68.2,37.4 51.6,37.4 25.0,90.0 40.9,90.0 60.0,50.4 79.1,90.0 95.0,90.0" fill="#F2ECE3"></polygon></svg></div><div><b id="chatName">Рэй · помощник Анны</b><small id="chatSub">в Telegram · отвечает сразу</small></div></div>
+    <div class="msgs" id="msgs" aria-live="polite"></div>
+    <div class="quick" id="quick" role="group" aria-label="Варианты вопросов"></div>
+   </div>
+   <div class="crm" id="crm" aria-hidden="true">
+    <div class="h"><span class="badge" id="crmBadge">Новый заказ</span><span class="mono" style="color:var(--mute)" id="crmTime">02:53</span></div>
+    <div class="sum" id="crmSum">2 980 ₽</div>
+    <dl><dt>Клиент</dt><dd id="crmWho">Ирина, Казань</dd><dt id="crmItemL">Товар</dt><dd id="crmItem">Набор для кухни</dd><dt>Источник</dt><dd id="crmSrc">Telegram</dd><dt>Статус</dt><dd id="crmState">Ждёт подтверждения</dd></dl>
+   </div>
+  </div>
+ </div>
+</div></section>
 
-    <div class="hero-art">
-      <canvas class="motion-canvas" aria-label="Интерактивная трёхмерная скульптура. Двигайте указателем, чтобы влиять на материю, и зажмите мышь для трансформации."></canvas>
-    </div>
+<section class="s wrap" id="how"><div class="in">
+ <h2>Рэй в работе за <span class="kw">10 минут</span></h2>
+ <div class="how">
+  <div><span class="mono">01</span><b>Подключите соцсети</b><p>Привяжите бота в Telegram, MAX, ВКонтакте, WhatsApp или Instagram. Пара кликов в кабинете.</p></div>
+  <div><span class="mono">02</span><b>Загрузите каталог</b><p>Товары или услуги, цены и условия: файлом или ссылкой на сайт. Рэй выучит их за пару минут.</p></div>
+  <div><span class="mono">03</span><b>Настройте голос</b><p>Решите, как Рэй представляется покупателям. Добавьте пару своих фраз, и он подхватит ваш стиль.</p></div>
+  <div><span class="mono">04</span><b>Получайте заказы</b><p>Рэй отвечает, продаёт и сам ведёт CRM. Вам остаётся подтвердить заказ и сказать спасибо.</p></div>
+ </div>
+</div></section>
 
-    <div class="interaction-hint" aria-hidden="true">
-      <i></i>
-      <p>ДВИГАЙТЕ КУРСОР<br><b>ЗАЖМИТЕ — ТРАНСФОРМАЦИЯ</b></p>
-    </div>
+<section class="s wrap" id="feat"><div class="in">
+ <h2 class="feath"><span class="l1">Забирает то, на что раньше</span> тратили <span class="kw">вечера</span></h2>
+ <div class="feat">
+  <div><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 9h20v12H12l-5 4v-4H5z"/><path d="M11 15h8"/></svg><b>Закрывает продажу</b><p>Отвечает на вопросы, подбирает продукт, работает с сомнениями и оформляет заказ. Днём и ночью.</p></div>
+  <div><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="5" width="18" height="20" rx="2"/><path d="M10 11h10M10 15h10M10 19h6"/></svg><b>Знает ваши продукты</b><p>Состав, применение, цены и акции вашей компании. Отвечает по каталогу и ничего не выдумывает.</p></div>
+  <div><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="4"/><path d="M4 24c1-4 4-6 7-6s6 2 7 6"/><path d="M19 9h7M19 13h7M21 17h5"/></svg><b>Ведёт CRM сам</b><p>Каждый покупатель попадает в карточку: что спрашивал, что купил, когда пора предложить повторный заказ.</p></div>
+  <div><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 23l2-6L20 6l4 4-11 11z"/><path d="M17 9l4 4"/></svg><b>Пишет за вас</b><p>Посты, ответы в комментариях, рассылки клиентам. В вашем стиле, а не канцеляритом.</p></div>
+  <div><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 24h20"/><path d="M8 24V16M14 24V11M20 24V6"/></svg><b>Записывает и бронирует</b><p>Подбирает удобное время, записывает на услугу и сам переносит запись, если планы поменялись.</p></div>
+  <div><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="15" cy="16" r="9"/><path d="M15 11v5l3 2M11 4h8"/></svg><b>Напоминает</b><p>О повторном заказе клиента, о дне рождения, о том, кому пора написать. Один понятный шаг в день.</p></div>
+ </div>
+</div></section>
 
-    <p class="side-note">ЗАКАЗЫ<br>УЖЕ В CRM<br>К УТРУ</p>
+<section class="s wrap" id="ind"><div class="in">
+ <div class="ind-head">
+  <h2>Подходит вашей <span class="kw">нише</span></h2>
+  <p class="ind-sub">Рэй работает круглые сутки и подстраивается под то, как продают в вашей отрасли. Выберите нишу и время, чтобы увидеть его в деле.</p>
+ </div>
+ <div class="ind-tabs" id="indTabs" role="tablist" aria-label="Отрасли" data-dyn></div>
+ <div class="ind-body" id="indPanel" role="tabpanel">
+  <div class="ind-rail" id="indRail" role="tablist" aria-label="Время дня" data-dyn></div>
+  <div class="ind-txt" data-dyn>
+   <h3 class="ind-h" id="indH"></h3>
+   <p class="ind-p" id="indP"></p>
+  </div>
+  <div class="ind-stage">
+   <i class="ind-ly l2" id="indL2" aria-hidden="true"></i><i class="ind-ly l1" id="indL1" aria-hidden="true"></i>
+   <div class="ind-card" id="indCard" data-dyn>
+    <div class="ix" id="indWin"></div>
+    <div class="ind-tip" id="indTip" role="status"></div>
+   </div>
+   <div class="ind-act"><button type="button" class="ind-b" id="indRe">Повторить<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.6-3.7M13.2 2.6v2.6h-2.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a class="ind-b pr" href="#try">Попробовать для своего бизнеса<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+ </div>
+</div></section>
+<section class="s wrap" id="cab"><div class="in">
+ <h2>День начинается со <span class="kw">сводки</span></h2>
+ <div class="cab">
+  <div class="panel">
+   <div class="ph2"><h3 id="hello">Доброе утро, Анна</h3><span class="mono">Пример данных</span></div>
+   <div class="tiles">
+    <div class="tile"><b>14</b><span>диалогов провёл Рэй</span></div>
+    <div class="tile"><b>8 940 ₽</b><span>3 новых заказа</span></div>
+    <div class="tile hot"><b>2</b><span>вопроса ждут вас</span></div>
+   </div>
+   <div class="tbl"><table>
+    <thead><tr><th>Покупатель</th><th>Соцсеть</th><th>Статус</th><th class="n">Сумма</th></tr></thead>
+    <tbody>
+     <tr><td>Ирина, Казань</td><td>Telegram</td><td><span class="chip">Заказ оформлен</span></td><td class="n">2 980 ₽</td></tr>
+     <tr><td>Денис</td><td>MAX</td><td><span class="chip a">Нужен ваш ответ</span></td><td class="n">—</td></tr>
+     <tr><td>Ольга</td><td>WhatsApp</td><td><span class="chip">Заказ оформлен</span></td><td class="n">4 470 ₽</td></tr>
+     <tr><td>Марат</td><td>ВКонтакте</td><td><span class="chip o">Думает · напомнить в пт</span></td><td class="n">—</td></tr>
+     <tr><td>Светлана</td><td>Instagram</td><td><span class="chip">Повторный заказ</span></td><td class="n">1 490 ₽</td></tr>
+    </tbody>
+   </table></div>
+  </div>
+  <div class="panel set">
+   <h3>Как Рэй представляется</h3>
+   <p>Выбор за вами. Переключите и посмотрите, как изменится диалог выше.</p>
+   <label class="opt"><input type="radio" name="voice" value="ai" id="v-ai" checked><span><b>Как ваш ИИ-помощник</b><small>«Здравствуйте! Я Рэй, ИИ-помощник Анны»</small></span></label>
+   <label class="opt"><input type="radio" name="voice" value="self" id="v-self"><span><b>От вашего имени</b><small>«Здравствуйте! Это Анна»</small></span></label>
+   <div class="lead-box"><b>Для команды</b><ul><li>Какие диалоги ждут сотрудника</li><li>О чём спрашивают чаще всего</li><li>Какая соцсеть приносит больше заказов</li></ul></div>
+  </div>
+ </div>
+</div></section>
 
-    <div class="hero-footer">
-      <div class="pagination" aria-label="Навигация по разделам">
-        <a class="active" href="#project">01</a>
-        <a href="#solutions">02</a>
-        <a href="#how-it-works">03</a>
-        <a href="#contact">04</a>
-      </div>
-      <a class="scroll-hint" href="#solutions">
-        Листайте, чтобы<br>узнать больше <span aria-hidden="true">↓</span>
-      </a>
-    </div>
-  </section>
+<section class="s wrap" id="rules"><div class="in">
+ <h2>Продаёт <span class="kw">честно</span></h2>
+ <div class="rules">
+  <div><b>Не выдумывает</b><p>Отвечает только по каталогу и правилам вашей компании.</p></div>
+  <div><b>Не обещает лишнего</b><p>Никаких выдуманных скидок, гарантий и чудо-эффектов. Ни вам, ни покупателям.</p></div>
+  <div><b>Не давит</b><p>Покупатель думает? Рэй мягко напомнит позже, а не будет писать каждый час.</p></div>
+  <div><b>Зовёт вас вовремя</b><p>Сложный вопрос Рэй передаёт вам с коротким пересказом диалога.</p></div>
+ </div>
+</div></section>
 
-  <section class="solutions-section" id="solutions">
-    <div class="section-kicker">
-      <span>/ 02</span>
-      <p>РАБОТАЕТ В ВАШИХ<br>КАНАЛАХ ПРОДАЖ</p>
-    </div>
-    <div class="section-heading">
-      <p>РЕШЕНИЯ</p>
-      <h2>Один бот.<br>Вся воронка в CRM.</h2>
-    </div>
-    <div class="capabilities-grid">
-      <article class="capability-card"><span>01</span><h3>Продаёт в диалоге</h3><p>Отвечает днём и ночью, подбирает продукт, снимает сомнения и оформляет заказ. Сложный вопрос передаёт вам с кратким пересказом.</p></article>
-<article class="capability-card"><span>02</span><h3>Знает ваши продукты</h3><p>Отвечает по каталогу и правилам компании. Не выдумывает скидки, гарантии и чудо-эффекты.</p></article>
-<article class="capability-card"><span>03</span><h3>Ведёт CRM сам</h3><p>Карточка клиента, заказы, напоминания о повторной покупке и утренняя сводка: что произошло, пока вы были офлайн.</p></article>
-    </div>
-  </section>
+<section class="s wrap" id="price"><div class="in">
+ <div class="ptop"><h2>Начните <span class="kw">бесплатно</span></h2>
+  <div class="per" role="group" aria-label="Период оплаты"><button data-p="m" aria-pressed="true">Месяц</button><button data-p="y" aria-pressed="false">Год<small>−20%</small></button></div></div>
+ <div class="plans">
+  <div class="plan"><div class="nm"><b>Старт</b></div><div class="price" data-m="990">990 ₽<small>/ мес</small></div>
+   <ul><li>1 соцсеть на выбор</li><li>До 300 диалогов в месяц</li><li>CRM и утренняя сводка</li><li>Каталог вашей компании</li></ul><a class="btn ghost" href="#try">Попробовать 7 дней</a></div>
+  <div class="plan pop"><div class="nm"><b>Бизнес</b><span class="chip a">Чаще выбирают</span></div><div class="price" data-m="2490">2 490 ₽<small>/ мес</small></div>
+   <ul><li>Все 5 соцсетей</li><li>До 1 500 диалогов в месяц</li><li>Посты и ответы в вашем стиле</li><li>Напоминания покупателям</li><li>Запись и бронирование</li></ul><a class="btn" href="#try">Попробовать 7 дней</a></div>
+  <div class="plan"><div class="nm"><b>Команда</b></div><div class="price" data-m="5990">5 990 ₽<small>/ мес</small></div>
+   <ul><li>Всё из тарифа «Бизнес»</li><li>До 5 000 диалогов в месяц</li><li>Кабинет команды и сигналы</li><li>Приоритетная поддержка</li></ul><a class="btn ghost" href="#try">Попробовать 7 дней</a></div>
+ </div>
+</div></section>
 
-  <section class="process-section" id="how-it-works">
-    <div class="process-orbit" aria-hidden="true">
-      <span>RAIZO</span>
-    </div>
-    <div class="process-copy">
-      <p class="eyebrow">/ 03 &nbsp;&nbsp; КАК ЭТО РАБОТАЕТ</p>
-      <h2>Подключили.<br>Загрузили.<br>Продаёт.</h2>
-      <ol>
-        <li><span>01</span>Подключите соцсети: Telegram, MAX, ВКонтакте, WhatsApp, Instagram.</li>
-        <li><span>02</span>Загрузите каталог и условия, настройте, как Рэй представляется покупателям.</li>
-        <li><span>03</span>Получайте заказы в CRM и исправляйте ответы бота по реальным диалогам.</li>
-      </ol>
-    </div>
-  </section>
+<section class="s wrap" id="faq"><div class="in">
+ <h2>Частые <span class="kw">вопросы</span></h2>
+ <div class="faq">
+  <details><summary>Нужно ли уметь программировать?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Нет. Соцсети подключаются в кабинете за пару кликов, а Рэй сразу знает каталог вашей компании.</p></details>
+  <details><summary>Подойдёт ли мой бизнес?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Да, если вы продаёте в соцсетях или мессенджерах: магазин, салон, онлайн-школа, сетевой бизнес. Загрузите каталог и условия, и Рэй выучит их.</p></details>
+  <details><summary>Покупатели поймут, что им отвечает ИИ?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Вы решаете сами: Рэй может представляться вашим ИИ-помощником или писать от вашего имени. Настройка меняется в кабинете в любой момент.</p></details>
+  <details><summary>Что, если Рэй не знает ответа?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Он не придумывает. Скажет покупателю, что уточнит, и передаст вопрос вам с коротким пересказом диалога.</p></details>
+  <details><summary>Кто видит моих покупателей?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Только вы и те, кому вы откроете доступ. Мы не передаём ваших клиентов третьим лицам.</p></details>
+  <details><summary>Можно отменить подписку?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Да, в любой момент в кабинете. Первые 7 дней бесплатны на любом тарифе.</p></details>
+ </div>
+</div></section>
 
-  <section class="pricing-section" id="pricing">
-        <div class="section-kicker">
-          <span>/ 04</span>
-          <p>7 ДНЕЙ БЕСПЛАТНО<br>НА ЛЮБОМ ТАРИФЕ</p>
-        </div>
-        <div class="section-heading">
-          <p>ТАРИФЫ</p>
-          <h2>Начните<br>бесплатно.</h2>
-        </div>
-        <div class="period-switch" role="group" aria-label="Период оплаты">
-          <button type="button" class="is-active" data-period="month" aria-pressed="true">Месяц</button>
-          <button type="button" data-period="year" aria-pressed="false">Год <i>−20%</i></button>
-        </div>
-        <div class="plans">
-          <article class="plan">
-            <h3>Старт</h3>
-            <p class="plan-price"><b data-month="990" data-year="792">990</b> ₽ <span>/ мес</span></p>
-            <p class="plan-note" data-year-note hidden>при оплате за год</p>
-            <ul><li>1 соцсеть на выбор</li><li>До 300 диалогов в месяц</li><li>CRM и утренняя сводка</li><li>Каталог вашей компании</li></ul>
-            <a class="plan-button" href="#contact">Попробовать 7 дней <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="plan is-featured">
-            <h3>Бизнес</h3><em class="plan-badge">Чаще выбирают</em>
-            <p class="plan-price"><b data-month="2&nbsp;490" data-year="1&nbsp;992">2&nbsp;490</b> ₽ <span>/ мес</span></p>
-            <p class="plan-note" data-year-note hidden>при оплате за год</p>
-            <ul><li>Все 5 соцсетей</li><li>До 1 500 диалогов в месяц</li><li>Посты и ответы в вашем стиле</li><li>Напоминания покупателям</li><li>Запись и бронирование</li></ul>
-            <a class="plan-button" href="#contact">Попробовать 7 дней <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="plan">
-            <h3>Команда</h3>
-            <p class="plan-price"><b data-month="5&nbsp;990" data-year="4&nbsp;792">5&nbsp;990</b> ₽ <span>/ мес</span></p>
-            <p class="plan-note" data-year-note hidden>при оплате за год</p>
-            <ul><li>Всё из тарифа «Бизнес»</li><li>До 5 000 диалогов в месяц</li><li>Кабинет команды и сигналы</li><li>Приоритетная поддержка</li></ul>
-            <a class="plan-button" href="#contact">Попробовать 7 дней <span aria-hidden="true">↗</span></a>
-          </article>
-        </div>
-      </section>
-
-      <section class="faq-section" id="faq">
-        <div class="section-kicker">
-          <span>/ 05</span>
-          <p>ОТВЕЧАЕМ<br>ЗАРАНЕЕ</p>
-        </div>
-        <div class="section-heading">
-          <p>ВОПРОСЫ</p>
-          <h2>Частые<br>вопросы</h2>
-        </div>
-        <div class="faq-list">
-          <details><summary>Нужно ли уметь программировать?</summary><p>Нет. Соцсети подключаются в кабинете за пару кликов, а Рэй сразу знает каталог вашей компании.</p></details>
-          <details><summary>Подойдёт ли мой бизнес?</summary><p>Да, если вы продаёте в соцсетях или мессенджерах: магазин, салон, онлайн-школа, сетевой бизнес. Загрузите каталог и условия, и Рэй выучит их.</p></details>
-          <details><summary>Покупатели поймут, что им отвечает ИИ?</summary><p>Вы решаете сами: Рэй может представляться вашим ИИ-помощником или писать от вашего имени. Настройка меняется в кабинете в любой момент.</p></details>
-          <details><summary>Что, если Рэй не знает ответа?</summary><p>Он не придумывает. Скажет покупателю, что уточнит, и передаст вопрос вам с коротким пересказом диалога.</p></details>
-          <details><summary>Кто видит моих покупателей?</summary><p>Только вы и те, кому вы откроете доступ. Мы не передаём ваших клиентов третьим лицам.</p></details>
-          <details><summary>Можно отменить подписку?</summary><p>Да, в любой момент в кабинете. Первые 7 дней бесплатны на любом тарифе.</p></details>
-        </div>
-      </section>
-
-      <section class="about-section" id="about">
-    <p>/ RAIZO — ЭТО</p>
-    <blockquote>
-      Не ещё один чат-бот.<br>А продавец и CRM<br>в одном кабинете.
-    </blockquote>
-  </section>
-
-  <section class="contact-section" id="contact">
-    <div>
-      <p class="eyebrow">/ 06 &nbsp;&nbsp; НАЧНЁМ С ДИАЛОГА</p>
-      <h2>Готовы продавать<br>без пауз?</h2>
-    </div>
-    <a href="mailto:hello@raizo.ai" class="contact-button">
-      <span>Обсудить проект</span>
-      <b aria-hidden="true">↗</b>
-    </a>
-    <footer>
-      <a class="logo logo-light" href="#project">RAIZO</a>
-      <a href="mailto:hello@raizo.ai">hello@raizo.ai</a>
-      <span>© 2026 RAIZO</span>
-    </footer>
-  </section>
+<section class="s wrap try" id="try"><div class="in">
+ <h2 class="tryh"><span class="nw">Напишите Рэю</span> <span class="kw">сегодня</span></h2>
+ <div class="tryg">
+  <div>
+   <p class="sub">Попробуйте, как покупатель и посмотрите, как он будет общаться с вашими клиентами.</p>
+   <div class="bots" style="margin-top:28px"><a class="btn" href="#try">Открыть в Telegram</a><a class="btn ghost" href="#try">Открыть в MAX</a><a class="btn ghost" href="#try">ВКонтакте</a></div>
+  </div>
+  <form class="form" id="lead" novalidate>
+   <label for="contact">Или оставьте телефон или ник в Telegram, пришлём ссылку</label>
+   <div class="row"><input id="contact" name="contact" autocomplete="tel" placeholder="+7 900 000-00-00 или @nick"><button class="btn" type="submit">Отправить</button></div>
+   <p class="ok" id="ok" hidden>Готово! Пришлём ссылку на Рэя в ближайшее время.</p>
+   <p class="err" id="err" hidden>Введите телефон или ник в Telegram, чтобы мы могли прислать ссылку.</p>
+  </form>
+ </div>
+</div></section>
 </main>
-<script src="assets/js/hero.js" defer></script>
-<script src="assets/js/pricing.js" defer></script>
+
+
+<div class="login" id="login" role="dialog" aria-label="Вход в RAIZO" hidden>
+ <div class="lg-top"><button class="lg-back" id="lgBack"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 8H3M7 4L3 8l4 4"/></svg>Назад</button>
+  <div class="lg-lang" role="group" aria-label="Язык"><button aria-pressed="true">RU</button><button aria-pressed="false">EN</button></div></div>
+ <div class="lg-card">
+  <form class="lg-form" id="lgForm" novalidate>
+   <h1>Вход в <svg class="lgo" viewBox="-20 -1845 8574 1875" role="img" aria-label="RAIZO"><defs><linearGradient id="lgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".9"/><stop offset=".85" stop-color="var(--acc)" stop-opacity="0"/></linearGradient></defs><circle cx="2856" cy="-1422" r="412" fill="var(--acc)" opacity=".2"/><circle cx="2856" cy="-1422" r="247" fill="var(--acc)"/><polygon points="2357,0 2856,-1033 3356,0" fill="url(#lgl)"/><g transform="scale(1,-1)"><path d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z M3069.96 1374H2637.96L1942.96 0H2356.96L2856.96 1034L3355.96 0H3769.96Z M4035.92 0V1374H4406.92V0Z M4797.88 0V287L5700.88 1073H4824.88V1374H6233.88V1122L5289.88 301H6253.88V0Z M8410.84 686Q8410.84 509 8345.84 373.5Q8280.84 238 8159.84 147.0Q8038.84 56 7866.34 9.5Q7693.84 -37 7478.84 -37Q7263.84 -37 7090.34 9.5Q6916.84 56 6794.84 147.0Q6672.84 238 6606.84 373.5Q6540.84 509 6540.84 686Q6540.84 863 6606.84 998.5Q6672.84 1134 6794.84 1225.0Q6916.84 1316 7090.34 1362.5Q7263.84 1409 7478.84 1409Q7693.84 1409 7866.34 1362.5Q8038.84 1316 8159.84 1225.0Q8280.84 1134 8345.84 998.5Q8410.84 863 8410.84 686ZM8035.84 686Q8035.84 763 8011.34 839.5Q7986.84 916 7924.34 977.0Q7861.84 1038 7753.84 1076.0Q7645.84 1114 7478.84 1114Q7366.84 1114 7281.84 1096.5Q7196.84 1079 7134.84 1048.0Q7072.84 1017 7030.84 975.5Q6988.84 934 6963.84 886.5Q6938.84 839 6928.34 787.5Q6917.84 736 6917.84 686Q6917.84 635 6928.34 583.0Q6938.84 531 6963.84 483.5Q6988.84 436 7030.84 395.0Q7072.84 354 7134.84 323.5Q7196.84 293 7281.84 275.5Q7366.84 258 7478.84 258Q7645.84 258 7753.84 296.0Q7861.84 334 7924.34 395.0Q7986.84 456 8011.34 532.5Q8035.84 609 8035.84 686Z" fill="currentColor"/></g></svg></h1>
+   <button type="button" class="sso" data-sso="VK ID"><i style="background:#0077FF">VK</i>Войти через VK ID</button>
+   <button type="button" class="sso" data-sso="МТС ID"><i style="background:#E30611">МТС</i>Войти через МТС ID</button>
+   <div class="or">или по почте</div>
+   <div class="fld"><label for="lgMail">Почта</label><div class="box"><input id="lgMail" type="email" autocomplete="email" placeholder="anna@example.ru"></div></div>
+   <div class="fld"><label for="lgPass">Пароль <a href="#login" id="lgForgot">Забыли пароль?</a></label><div class="box"><input id="lgPass" type="password" autocomplete="current-password"><button type="button" class="eye" id="lgEye" aria-label="Показать пароль"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1.5 10S4.5 4 10 4s8.5 6 8.5 6-3 6-8.5 6-8.5-6-8.5-6z"/><circle cx="10" cy="10" r="2.6"/></svg></button></div></div>
+   <button type="submit" class="lg-go">Войти</button>
+   <p class="lg-msg" id="lgMsg" aria-live="polite"></p>
+   <p class="lg-alt">Нет аккаунта? <a href="#login" id="lgReg">Зарегистрироваться</a></p>
+  </form>
+  <div class="lg-prev" aria-hidden="true"><div class="app">
+   <aside><div class="lg"><svg class="lgo" viewBox="-20 -1845 8574 1875" role="img" aria-label="RAIZO"><defs><linearGradient id="lga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".9"/><stop offset=".85" stop-color="var(--acc)" stop-opacity="0"/></linearGradient></defs><circle cx="2856" cy="-1422" r="412" fill="var(--acc)" opacity=".2"/><circle cx="2856" cy="-1422" r="247" fill="var(--acc)"/><polygon points="2357,0 2856,-1033 3356,0" fill="url(#lga)"/><g transform="scale(1,-1)"><path d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z M3069.96 1374H2637.96L1942.96 0H2356.96L2856.96 1034L3355.96 0H3769.96Z M4035.92 0V1374H4406.92V0Z M4797.88 0V287L5700.88 1073H4824.88V1374H6233.88V1122L5289.88 301H6253.88V0Z M8410.84 686Q8410.84 509 8345.84 373.5Q8280.84 238 8159.84 147.0Q8038.84 56 7866.34 9.5Q7693.84 -37 7478.84 -37Q7263.84 -37 7090.34 9.5Q6916.84 56 6794.84 147.0Q6672.84 238 6606.84 373.5Q6540.84 509 6540.84 686Q6540.84 863 6606.84 998.5Q6672.84 1134 6794.84 1225.0Q6916.84 1316 7090.34 1362.5Q7263.84 1409 7478.84 1409Q7693.84 1409 7866.34 1362.5Q8038.84 1316 8159.84 1225.0Q8280.84 1134 8345.84 998.5Q8410.84 863 8410.84 686ZM8035.84 686Q8035.84 763 8011.34 839.5Q7986.84 916 7924.34 977.0Q7861.84 1038 7753.84 1076.0Q7645.84 1114 7478.84 1114Q7366.84 1114 7281.84 1096.5Q7196.84 1079 7134.84 1048.0Q7072.84 1017 7030.84 975.5Q6988.84 934 6963.84 886.5Q6938.84 839 6928.34 787.5Q6917.84 736 6917.84 686Q6917.84 635 6928.34 583.0Q6938.84 531 6963.84 483.5Q6988.84 436 7030.84 395.0Q7072.84 354 7134.84 323.5Q7196.84 293 7281.84 275.5Q7366.84 258 7478.84 258Q7645.84 258 7753.84 296.0Q7861.84 334 7924.34 395.0Q7986.84 456 8011.34 532.5Q8035.84 609 8035.84 686Z" fill="currentColor"/></g></svg></div><div class="new">+ Подключить соцсеть</div><small>Кабинет</small><a class="on">Сводка</a><a>Покупатели</a><a>Заказы</a><small>Настройки</small><a>Каталог</a><a>Голос Рэя</a><a>Команда</a></aside>
+   <main><div class="crumbs">Кабинет › <b>Анна Смирнова</b></div>
+    <div class="who"><i>АС</i><div><b>Анна Смирнова</b><span>3 соцсети подключены</span></div></div>
+    <div class="cards">
+     <div class="kp"><small>Заказы за ночь</small><b>3<em>+2</em></b><svg viewBox="0 0 200 30" preserveAspectRatio="none"><polyline points="0,24 25,22 50,25 75,18 100,20 125,12 150,14 175,8 200,6" fill="none" stroke="#FFA10A" stroke-width="1.6"/><polygon points="0,30 0,24 25,22 50,25 75,18 100,20 125,12 150,14 175,8 200,6 200,30" fill="#FFA10A" opacity=".12"/></svg></div>
+     <div class="kp"><small>Выручка за неделю</small><b>21 480 ₽<em>+18%</em></b><svg viewBox="0 0 200 30" preserveAspectRatio="none"><polyline points="0,26 25,25 50,20 75,22 100,15 125,16 150,10 175,11 200,4" fill="none" stroke="#FFA10A" stroke-width="1.6"/><polygon points="0,30 0,26 25,25 50,20 75,22 100,15 125,16 150,10 175,11 200,4 200,30" fill="#FFA10A" opacity=".12"/></svg></div>
+     <div class="kp"><small>Диалогов провёл Рэй</small><b>142</b><svg viewBox="0 0 200 30" preserveAspectRatio="none"><polyline points="0,20 25,18 50,22 75,14 100,16 125,10 150,12 175,9 200,7" fill="none" stroke="#FFA10A" stroke-width="1.6"/><polygon points="0,30 0,20 25,18 50,22 75,14 100,16 125,10 150,12 175,9 200,7 200,30" fill="#FFA10A" opacity=".12"/></svg></div>
+    </div></main></div></div>
+ </div>
+ <p class="lg-terms">Нажимая «Войти», вы принимаете <a href="#login">Условия использования</a> и <a href="#login">Политику конфиденциальности</a>.</p>
+</div>
+<footer class="wrap ft"><div class="in">
+ <div class="ft-brand">
+  <a href="#hero" class="ft-logo" aria-label="RAIZO — наверх"><svg class="logo" viewBox="-20 -1845 8574 1875" role="img" aria-label="RAIZO"><defs><linearGradient id="lgf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".9"/><stop offset=".85" stop-color="var(--acc)" stop-opacity="0"/></linearGradient></defs><circle cx="2856" cy="-1422" r="412" fill="var(--acc)" opacity=".2"/><circle cx="2856" cy="-1422" r="247" fill="var(--acc)"/><polygon points="2357,0 2856,-1033 3356,0" fill="url(#lgf)"/><g transform="scale(1,-1)"><path d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z M3069.96 1374H2637.96L1942.96 0H2356.96L2856.96 1034L3355.96 0H3769.96Z M4035.92 0V1374H4406.92V0Z M4797.88 0V287L5700.88 1073H4824.88V1374H6233.88V1122L5289.88 301H6253.88V0Z M8410.84 686Q8410.84 509 8345.84 373.5Q8280.84 238 8159.84 147.0Q8038.84 56 7866.34 9.5Q7693.84 -37 7478.84 -37Q7263.84 -37 7090.34 9.5Q6916.84 56 6794.84 147.0Q6672.84 238 6606.84 373.5Q6540.84 509 6540.84 686Q6540.84 863 6606.84 998.5Q6672.84 1134 6794.84 1225.0Q6916.84 1316 7090.34 1362.5Q7263.84 1409 7478.84 1409Q7693.84 1409 7866.34 1362.5Q8038.84 1316 8159.84 1225.0Q8280.84 1134 8345.84 998.5Q8410.84 863 8410.84 686ZM8035.84 686Q8035.84 763 8011.34 839.5Q7986.84 916 7924.34 977.0Q7861.84 1038 7753.84 1076.0Q7645.84 1114 7478.84 1114Q7366.84 1114 7281.84 1096.5Q7196.84 1079 7134.84 1048.0Q7072.84 1017 7030.84 975.5Q6988.84 934 6963.84 886.5Q6938.84 839 6928.34 787.5Q6917.84 736 6917.84 686Q6917.84 635 6928.34 583.0Q6938.84 531 6963.84 483.5Q6988.84 436 7030.84 395.0Q7072.84 354 7134.84 323.5Q7196.84 293 7281.84 275.5Q7366.84 258 7478.84 258Q7645.84 258 7753.84 296.0Q7861.84 334 7924.34 395.0Q7986.84 456 8011.34 532.5Q8035.84 609 8035.84 686Z" fill="currentColor"/></g></svg></a>
+  <p>ИИ-агент, который продаёт за вас в&nbsp;соцсетях и мессенджерах 24/7.</p>
+  <div class="ft-lang" role="group" aria-label="Язык"><button aria-pressed="true">RU</button><span aria-hidden="true">·</span><button aria-pressed="false">EN</button></div>
+ </div>
+ <nav class="ft-cols" aria-label="Разделы сайта">
+  <div><h4>Продукт</h4><a href="#demo">Как продаёт</a><a href="#ind">Отрасли</a><a href="#feat">Возможности</a><a href="#price">Тарифы</a></div>
+  <div><h4>Ресурсы</h4><a href="#faq">Частые вопросы</a><a href="#try">Попробовать Рэя</a><a href="#login">Войти</a></div>
+  <div><h4>Документы</h4><a href="#privacy">Конфиденциальность</a><a href="#terms">Условия</a><a href="#security">Безопасность</a></div>
+ </nav>
+</div></footer>
+<script src="assets/js/app.js"></script>
 </body>
 </html>
