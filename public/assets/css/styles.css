@@ -572,13 +572,8 @@ tr:last-child td{border-bottom:0}
 .form .err{margin:12px 0 0;font-size:15px;color:var(--accT)}
 .note{color:var(--mute);font-size:14px;margin-top:14px}
 
-/* подвал — механика Sellar: орбита со знаком, призыв и колонки, нижняя строка */
-footer.ft{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
-.ft-orbit{position:relative;height:clamp(200px,18vw,240px)}
-.ft-arc{position:absolute;inset:0;width:100%;height:100%}
-.ft-sun{position:absolute;left:50%;top:65%;width:clamp(88px,7.5vw,112px);transform:translate(-50%,-50%)}
-.ft-glow{position:absolute;inset:-32px;border-radius:50%;background:var(--acc);filter:blur(48px);opacity:.4}
-.ft-mk{position:relative;display:block;width:100%;height:auto}
+/* подвал — механика Sellar: призыв и колонки, нижняя строка */
+footer.ft{border-top:1px solid var(--line);padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
 .ft-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 32px;padding-top:clamp(40px,4vw,56px)}
 .ft-cta{grid-column:span 2}
 .ft-cta h2{font-size:clamp(30px,3.2vw,46px);letter-spacing:-0.035em;line-height:1.08;max-width:none}
