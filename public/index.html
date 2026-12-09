@@ -160,17 +160,42 @@
  </div>
 </div></section>
 
-<section class="s wrap" id="faq"><div class="in">
- <h2>Частые <span class="kw">вопросы</span></h2>
- <div class="faq">
-  <details><summary>Нужно ли уметь программировать?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Нет. Соцсети подключаются в кабинете за пару кликов, а Рэй сразу знает каталог вашей компании.</p></details>
-  <details><summary>Подойдёт ли мой бизнес?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Да, если вы продаёте в соцсетях или мессенджерах: магазин, салон, онлайн-школа, сетевой бизнес. Загрузите каталог и условия, и Рэй выучит их.</p></details>
-  <details><summary>Покупатели поймут, что им отвечает ИИ?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Вы решаете сами: Рэй может представляться вашим ИИ-помощником или писать от вашего имени. Настройка меняется в кабинете в любой момент.</p></details>
-  <details><summary>Что, если Рэй не знает ответа?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Он не придумывает. Скажет покупателю, что уточнит, и передаст вопрос вам с коротким пересказом диалога.</p></details>
-  <details><summary>Кто видит моих покупателей?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Только вы и те, кому вы откроете доступ. Мы не передаём ваших клиентов третьим лицам.</p></details>
-  <details><summary>Можно отменить подписку?<i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor" shape-rendering="crispEdges"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></summary><p>Да, в любой момент в кабинете. Первые 7 дней бесплатны на любом тарифе.</p></details>
+<section class="s wrap" id="faq">
+<div class="in">
+ <!-- Механика как в Sellar: заголовок слева стоит на месте, пока листается список; открыт один вопрос, первый — сразу -->
+ <div class="faqg">
+  <div class="faq-side">
+   <h2 class="ml"><span class="ml-l"><span>Частые</span></span><span class="ml-l" style="--i:1"><span class="kw">вопросы</span></span></h2>
+  </div>
+  <div class="faq" data-reveal style="--rd:.1s">
+   <div class="qa">
+    <button type="button" class="qa-q" id="faq-q-0" aria-expanded="false" aria-controls="faq-a-0"><span>Нужно ли уметь программировать?</span><i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></button>
+    <div class="qa-a" id="faq-a-0" role="region" aria-labelledby="faq-q-0"><div><p>Нет. Соцсети подключаются в кабинете за пару кликов, а Рэй сразу знает каталог вашей компании.</p></div></div>
+   </div>
+   <div class="qa">
+    <button type="button" class="qa-q" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1"><span>Подойдёт ли мой бизнес?</span><i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></button>
+    <div class="qa-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1"><div><p>Да, если вы продаёте в соцсетях или мессенджерах: магазин, салон, онлайн-школа, сетевой бизнес. Загрузите каталог и условия, и Рэй выучит их.</p></div></div>
+   </div>
+   <div class="qa">
+    <button type="button" class="qa-q" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2"><span>Покупатели поймут, что им отвечает ИИ?</span><i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></button>
+    <div class="qa-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2"><div><p>Вы решаете сами: Рэй может представляться вашим ИИ-помощником или писать от вашего имени. Настройка меняется в кабинете в любой момент.</p></div></div>
+   </div>
+   <div class="qa">
+    <button type="button" class="qa-q" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3"><span>Что, если Рэй не знает ответа?</span><i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></button>
+    <div class="qa-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3"><div><p>Он не придумывает. Скажет покупателю, что уточнит, и передаст вопрос вам с коротким пересказом диалога.</p></div></div>
+   </div>
+   <div class="qa">
+    <button type="button" class="qa-q" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4"><span>Кто видит моих покупателей?</span><i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></button>
+    <div class="qa-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4"><div><p>Только вы и те, кому вы откроете доступ. Мы не передаём ваших клиентов третьим лицам.</p></div></div>
+   </div>
+   <div class="qa">
+    <button type="button" class="qa-q" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5"><span>Можно отменить подписку?</span><i aria-hidden="true"><svg viewBox="0 0 25 25" width="25" height="25" fill="currentColor"><path d="M11 0h3v25h-3zM0 11h25v3H0z"/></svg></i></button>
+    <div class="qa-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5"><div><p>Да, в любой момент в кабинете. Первые 7 дней бесплатны на любом тарифе.</p></div></div>
+   </div>
+  </div>
  </div>
-</div></section>
+</div>
+</section>
 
 <section class="s wrap try" id="try"><div class="in">
  <h2 class="tryh"><span class="nw">Напишите Рэю</span> <span class="kw">сегодня</span></h2>
@@ -217,18 +242,28 @@
  </div>
  <p class="lg-terms">Нажимая «Войти», вы принимаете <a href="#login">Условия использования</a> и <a href="#login">Политику конфиденциальности</a>.</p>
 </div>
-<footer class="wrap ft"><div class="in">
- <div class="ft-brand">
-  <a href="#hero" class="ft-logo" aria-label="RAIZO — наверх"><svg class="logo" viewBox="-20 -1845 8574 1875" role="img" aria-label="RAIZO"><defs><linearGradient id="lgf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".9"/><stop offset=".85" stop-color="var(--acc)" stop-opacity="0"/></linearGradient></defs><circle cx="2856" cy="-1422" r="412" fill="var(--acc)" opacity=".2"/><circle cx="2856" cy="-1422" r="247" fill="var(--acc)"/><polygon points="2357,0 2856,-1033 3356,0" fill="url(#lgf)"/><g transform="scale(1,-1)"><path d="M586 0H215V1374H1145Q1295 1374 1399.5 1343.0Q1504 1312 1569.5 1255.0Q1635 1198 1664.5 1117.5Q1694 1037 1694 938Q1694 851 1669.5 786.0Q1645 721 1603.5 674.5Q1562 628 1507.0 596.0Q1452 564 1391 543L1841 0H1407L991 506H586ZM1319 940Q1319 980 1308.5 1008.0Q1298 1036 1272.0 1053.5Q1246 1071 1202.5 1079.0Q1159 1087 1094 1087H586V793H1094Q1159 793 1202.5 801.0Q1246 809 1272.0 826.5Q1298 844 1308.5 872.0Q1319 900 1319 940Z M3069.96 1374H2637.96L1942.96 0H2356.96L2856.96 1034L3355.96 0H3769.96Z M4035.92 0V1374H4406.92V0Z M4797.88 0V287L5700.88 1073H4824.88V1374H6233.88V1122L5289.88 301H6253.88V0Z M8410.84 686Q8410.84 509 8345.84 373.5Q8280.84 238 8159.84 147.0Q8038.84 56 7866.34 9.5Q7693.84 -37 7478.84 -37Q7263.84 -37 7090.34 9.5Q6916.84 56 6794.84 147.0Q6672.84 238 6606.84 373.5Q6540.84 509 6540.84 686Q6540.84 863 6606.84 998.5Q6672.84 1134 6794.84 1225.0Q6916.84 1316 7090.34 1362.5Q7263.84 1409 7478.84 1409Q7693.84 1409 7866.34 1362.5Q8038.84 1316 8159.84 1225.0Q8280.84 1134 8345.84 998.5Q8410.84 863 8410.84 686ZM8035.84 686Q8035.84 763 8011.34 839.5Q7986.84 916 7924.34 977.0Q7861.84 1038 7753.84 1076.0Q7645.84 1114 7478.84 1114Q7366.84 1114 7281.84 1096.5Q7196.84 1079 7134.84 1048.0Q7072.84 1017 7030.84 975.5Q6988.84 934 6963.84 886.5Q6938.84 839 6928.34 787.5Q6917.84 736 6917.84 686Q6917.84 635 6928.34 583.0Q6938.84 531 6963.84 483.5Q6988.84 436 7030.84 395.0Q7072.84 354 7134.84 323.5Q7196.84 293 7281.84 275.5Q7366.84 258 7478.84 258Q7645.84 258 7753.84 296.0Q7861.84 334 7924.34 395.0Q7986.84 456 8011.34 532.5Q8035.84 609 8035.84 686Z" fill="currentColor"/></g></svg></a>
-  <p>ИИ-агент, который продаёт за вас в&nbsp;соцсетях и мессенджерах 24/7.</p>
-  <div class="ft-lang" role="group" aria-label="Язык"><button aria-pressed="true">RU</button><span aria-hidden="true">·</span><button aria-pressed="false">EN</button></div>
+<footer class="ft">
+ <!-- Подвал по механике Sellar: орбита во всю ширину, знак RAIZO ровно на её середине, без границы с блоком выше -->
+ <div class="ft-orbit" aria-hidden="true">
+  <svg class="ft-arc" viewBox="0 0 100 100" preserveAspectRatio="none"><defs><linearGradient id="ftOrb" x1="0" x2="1"><stop offset="0" style="stop-color:var(--acc)" stop-opacity="0"/><stop offset=".5" style="stop-color:var(--acc)" stop-opacity=".9"/><stop offset="1" style="stop-color:var(--acc)" stop-opacity="0"/></linearGradient></defs><path d="M0 18 Q50 112 100 18" fill="none" stroke="url(#ftOrb)" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
+  <div class="ft-sun"><span class="ft-glow"></span><svg class="ft-mk" viewBox="0 0 120 120"><defs><linearGradient id="ftMk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB02E" stop-opacity=".95"/><stop offset="1" stop-color="#FFB02E" stop-opacity="0"/></linearGradient></defs><rect width="120" height="120" rx="28" fill="#14120F"/><circle cx="60" cy="31.4" r="22" fill="#FFB02E" opacity=".22"/><circle cx="60" cy="31.4" r="12.5" fill="#FFB02E"/><polygon points="40.9,90.0 60.0,50.4 79.1,90.0" fill="url(#ftMk)"/><polygon points="68.2,37.4 51.6,37.4 25.0,90.0 40.9,90.0 60.0,50.4 79.1,90.0 95.0,90.0" fill="#F2ECE3"/></svg></div>
  </div>
- <nav class="ft-cols" aria-label="Разделы сайта">
-  <div><h4>Продукт</h4><a href="#demo">Как продаёт</a><a href="#ind">Отрасли</a><a href="#feat">Возможности</a><a href="#price">Тарифы</a></div>
-  <div><h4>Ресурсы</h4><a href="#faq">Частые вопросы</a><a href="#try">Попробовать Рэя</a><a href="#login">Войти</a></div>
-  <div><h4>Документы</h4><a href="#privacy">Конфиденциальность</a><a href="#terms">Условия</a><a href="#security">Безопасность</a></div>
- </nav>
-</div></footer>
+ <div class="wrap"><div class="in">
+  <div class="ft-grid" data-reveal>
+   <div class="ft-cta">
+    <h2 class="ml"><span class="ml-l"><span>Подключите Рэя</span></span><span class="ml-l" style="--i:1"><span>и получайте заказы, пока спите</span></span></h2>
+    <p>Первые 7 дней бесплатно на любом тарифе</p>
+    <a class="btn" href="#try">Попробовать Рэя</a>
+   </div>
+   <nav aria-label="Продукт"><h3>Продукт</h3><ul><li><a href="#demo">Как продаёт</a></li><li><a href="#ind">Отрасли</a></li><li><a href="#feat">Возможности</a></li><li><a href="#price">Тарифы</a></li><li><a href="#faq">Частые вопросы</a></li><li><a href="#login">Войти</a></li></ul></nav>
+   <nav aria-label="Документы"><h3>Документы</h3><ul><li><a href="#privacy">Конфиденциальность</a></li><li><a href="#terms">Условия</a></li><li><a href="#security">Безопасность</a></li></ul></nav>
+  </div>
+  <div class="ft-bottom">
+   <p>© 2026 RAIZO. Все права защищены.</p>
+   <div class="ft-lang" role="group" aria-label="Язык"><button aria-pressed="true">RU</button><span aria-hidden="true">·</span><button aria-pressed="false">EN</button></div>
+  </div>
+ </div></div>
+</footer>
 <script src="assets/js/app.js"></script>
 </body>
 </html>

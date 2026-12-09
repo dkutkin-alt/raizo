@@ -528,16 +528,29 @@ tr:last-child td{border-bottom:0}
 .plan .btn{justify-content:center}
 .draft{margin-top:18px;color:var(--mute);font-size:14px}
 
-/* faq */
-.faq{margin-top:clamp(36px,4vw,64px);border-top:1px solid var(--ink)}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-size:clamp(19px,1.6vw,24px);letter-spacing:-0.02em}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary i{flex:none;width:30px;height:30px;display:grid;place-items:center;font-size:0;color:var(--ink);transition:transform .25s,color .25s}
-.faq summary i svg{display:block}
-.faq details[open] summary i path{shape-rendering:geometricPrecision}
-.faq details[open] summary i{transform:rotate(45deg);color:var(--acc)}
-.faq p{margin:0 0 24px;color:var(--mute);max-width:62ch;font-size:16.5px}
+/* faq — механика Sellar: заголовок слева закреплён, открыт один вопрос, ответ раскрывается по высоте */
+.faqg{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:start}
+@media(min-width:1024px){.faqg{grid-template-columns:minmax(0,440px) minmax(0,660px);justify-content:space-between;gap:80px}.faq-side{position:sticky;top:112px}}
+#faq h2{font-size:clamp(44px,5.6vw,92px)}
+.faq{border-top:1px solid var(--ink)}
+.qa{border-bottom:1px solid var(--line)}
+.qa-q{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding:24px 0;font-size:clamp(19px,1.6vw,24px);line-height:1.3;letter-spacing:-0.02em}
+.qa-q:focus-visible{outline:2px solid var(--accT);outline-offset:4px;border-radius:6px}
+.qa-q i{flex:none;width:30px;height:30px;display:grid;place-items:center;color:var(--accT);transition:transform .2s}
+.qa-q i svg{width:22px;height:22px}
+.qa.on .qa-q i{transform:rotate(45deg)}
+.qa-a{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .22s ease-out,opacity .22s ease-out,padding .22s ease-out}
+.qa.on .qa-a{grid-template-rows:1fr;opacity:1;padding-bottom:24px}
+.qa-a>div{min-height:0;overflow:hidden}
+.qa-a p{margin:0;padding-right:48px;max-width:62ch;color:var(--mute);font-size:clamp(16px,1.2vw,18px);line-height:1.5}
+
+/* появление при прокрутке и строки заголовка из-под маски — как в Sellar */
+.ml-l{display:block;overflow:hidden;padding-bottom:.16em;margin-bottom:-.16em}
+.ml-l>span{display:inline-block}
+.js [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.8,.2,1) var(--rd,0s),transform .7s cubic-bezier(.2,.8,.2,1) var(--rd,0s)}
+.js [data-reveal].seen{opacity:1;transform:none}
+.js .ml .ml-l>span{transform:translateY(110%);transition:transform .9s cubic-bezier(.2,.8,.2,1) calc(var(--i,0)*.09s)}
+.js .ml.seen .ml-l>span{transform:none}
 
 /* try */
 .try{text-align:left}
@@ -559,21 +572,29 @@ tr:last-child td{border-bottom:0}
 .form .err{margin:12px 0 0;font-size:15px;color:var(--accT)}
 .note{color:var(--mute);font-size:14px;margin-top:14px}
 
-footer.ft{border-top:1px solid var(--line);padding-block:clamp(40px,4vw,56px) calc(96px + env(safe-area-inset-bottom,0px))}
-.ft .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:40px clamp(32px,5vw,80px);align-items:start}
-.ft-logo{display:inline-block;color:var(--ink)}
-.ft-logo .logo{display:block;height:38px;width:auto}
-.ft-brand p{margin:22px 0 0;color:var(--mute);font-size:17px;line-height:1.6;max-width:32ch}
+/* подвал — механика Sellar: орбита со знаком, призыв и колонки, нижняя строка */
+footer.ft{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
+.ft-orbit{position:relative;height:clamp(200px,18vw,240px)}
+.ft-arc{position:absolute;inset:0;width:100%;height:100%}
+.ft-sun{position:absolute;left:50%;top:65%;width:clamp(88px,7.5vw,112px);transform:translate(-50%,-50%)}
+.ft-glow{position:absolute;inset:-32px;border-radius:50%;background:var(--acc);filter:blur(48px);opacity:.4}
+.ft-mk{position:relative;display:block;width:100%;height:auto}
+.ft-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:48px 32px;padding-top:clamp(40px,4vw,56px)}
+.ft-cta{grid-column:span 2}
+.ft-cta h2{font-size:clamp(30px,3.2vw,46px);letter-spacing:-0.035em;line-height:1.08;max-width:none}
+.ft-cta p{margin:16px 0 0;color:var(--mute);font-size:clamp(16px,1.3vw,18px)}
+.ft-cta .btn{margin-top:32px}
+.ft nav h3{margin:0;font-size:16px;font-weight:500;letter-spacing:-0.01em}
+.ft nav ul{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
+.ft nav a{color:var(--mute);font-size:16px;transition:color .2s}
+.ft nav a:hover{color:var(--ink)}
+.ft-bottom{margin-top:64px;padding-top:32px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.ft-bottom p{margin:0;color:var(--mute);font-size:14px}
+.ft-bottom .ft-lang{margin-top:0}
+@media(max-width:760px){.ft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ft-bottom{flex-direction:column-reverse}}
 .ft-lang{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:15px}
 .ft-lang span{color:var(--mute);font-size:12px}
 .ft-lang button{all:unset;cursor:pointer;color:var(--mute)}
 .ft-lang button[aria-pressed="true"]{color:var(--ink)}
 .ft-lang button:focus-visible{outline:2px solid var(--accT);outline-offset:3px;border-radius:4px}
-.ft-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;padding-top:4px}
-.ft-cols h4{margin:0 0 20px;font-size:15px;font-weight:500;color:var(--ink);letter-spacing:-0.01em}
-.ft-cols div{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-.ft-cols a{color:var(--mute);font-size:17px;transition:color .2s}
-.ft-cols a:hover{color:var(--ink)}
-@media(max-width:900px){.ft .in{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.ft-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:520px){@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
